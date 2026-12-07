@@ -26,7 +26,6 @@
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
-% Adjust margins
 \addtolength{\oddsidemargin}{-0.5in}
 \addtolength{\evensidemargin}{-0.5in}
 \addtolength{\textwidth}{1in}
@@ -44,8 +43,6 @@
 
 \pdfgentounicode=1
 
-%-------------------------
-% Custom commands 
 \newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
 \newcommand{\resumeSubheading}[4]{
   \vspace{-2pt}\item
@@ -53,78 +50,77 @@
       \textbf{#1} & #2 \\
       \textit{\small#3} & \textit{\small #4} \\
     \end{tabular*}\vspace{-7pt}}
-\newcommand{\resumeProjectHeading}[2]{\item\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}\small#1 & #2 \\\end{tabular*}\vspace{-7pt}}
+\newcommand{\resumeProjectHeading}[2]{\item\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}\small#1 & #2 \\ \end{tabular*}\vspace{-7pt}}
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
-%-------------------------------------------
-%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
 \begin{document}
 
-%----------HEADING----------
 \begin{center}
     \textbf{\Huge \scshape Sarthak Thapliyal} \\ \vspace{1pt}
-    \small +91-7895364210 $|$ \href{mailto:sarthakthapliyal007@gmail.com}{\underline{sarthakthapliyal007@gmail.com}} $|$ 
-    \href{https://www.linkedin.com/in/sarthakthapliyal/}{\underline{linkedin.com/in/sarthakthapliyal}}
+    \small +91-7895364210 $|$ \href{mailto:sarthakthapliyal007@gmail.com}{\underline{sarthakthapliyal007@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/sarthakthapliyal/}{\underline{linkedin.com/in/sarthakthapliyal}} $|$
+    \href{https://github.com/sarthakthapliyal01}{\underline{github.com/sarthakthapliyal01}}
 \end{center}
 
-%-----------EDUCATION-----------
 \section{Education}
   \resumeSubHeadingListStart
-
     \resumeSubheading
       {Graphic Era Hill University}{Dehradun, Uttarakhand}
       {Bachelor of Technology in Computer Science \& Engineering (Specialization in AI/ML)}{Aug.\ 2023 -- Present}
       \resumeItemListStart
-        \resumeItem{Relevant Coursework: Object-Oriented Programming, Databases, Data Structures and Algorithms, Operating Systems, Computer Networks, Machine Learning}
+        \resumeItem{Relevant Coursework: Data Structures and Algorithms, Databases, Operating Systems, Computer Networks, Machine Learning, Object-Oriented Programming}
       \resumeItemListEnd
-
-    \resumeSubheading
-      {Army Public School}{Dehradun, Uttarakhand}
-      {Class XII - 71.6\%}{2022}
-
-    \resumeSubheading
-      {Army Public School}{Dehradun, Uttarakhand}
-      {Class X - 83.2\%}{2020}
-
   \resumeSubHeadingListEnd
 
-%-----------TECHNICAL SKILLS-----------
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Programming Languages}{: Python, C++, Java} \\
-     \textbf{Frameworks \& Libraries}{: TensorFlow, Keras, PyTorch, Scikit-learn, Pandas, NumPy, OpenCV, NLTK} \\
-     \textbf{Databases}{: MongoDB, MySQL} \\
-     \textbf{Tools \& Platforms}{: Git, OpenAI API, Matplotlib}
+     \textbf{Programming Languages}{: Python, C++, Java, TypeScript, JavaScript} \\
+     \textbf{Frameworks \& Libraries}{: React, Next.js, NestJS, FastAPI, TensorFlow, PyTorch, Scikit-learn, Pandas, NumPy} \\
+     \textbf{Databases}{: PostgreSQL, MongoDB, MySQL, Firebase} \\
+     \textbf{Tools \& Platforms}{: Git, GitHub, Prisma, OpenAI API}
     }}
  \end{itemize}
 
-%-----------PROJECTS-----------
 \section{Projects}
   \resumeSubHeadingListStart
     \resumeProjectHeading
-        {\textbf{AI Chess Bot} $|$ \emph{Python, Chess Engine, Minimax Algorithm}}{2025}
+        {\textbf{FinVerse AI} $|$ \emph{Next.js, TypeScript, NestJS, PostgreSQL, Python}}{2025 -- Present}
         \resumeItemListStart
-          \resumeItem{Developed an AI-powered chess engine in Python leveraging the python-chess library for real-time interactive gameplay.}
-          \resumeItem{Implemented minimax algorithm with heuristic evaluation functions for intelligent move selection.}
-          \resumeItem{Designed state management logic to track gameplay and ensure optimal performance.}
+          \resumeItem{Major project built with a 4-member team: a finance platform that puts personal money management and stock analysis in one place, with a web app and an Android app.}
+          \resumeItem{Worked on the dashboard where users track expenses, savings and their investment portfolio, along with market data and stock-level analysis.}
+          \resumeItem{Kept the numbers honest by doing all calculations (returns, ratios, totals) in code first; an open-source LLM (Qwen2.5) only explains the result, and its answer is checked against the computed values before it is shown to the user.}
         \resumeItemListEnd
 
     \resumeProjectHeading
-        {\textbf{Phishing Website \& Email Detector} $|$ \emph{Python, NLP, Machine Learning}}{2025}
+        {\textbf{QMetrix} $|$ \emph{React, FastAPI, Auth0, Tailwind CSS}}{2026}
         \resumeItemListStart
-          \resumeItem{Built a machine learning-based phishing detection system in Python to identify malicious URLs and fraudulent emails.}
-          \resumeItem{Implemented URL feature extraction, email header parsing, and NLP-based content classification.}
-          \resumeItem{Achieved improved detection accuracy by applying supervised learning models and feature engineering techniques.}
+          \resumeItem{Built a project and test management dashboard that connects Jira, GitHub, GitLab and Azure Boards, so a team can see issues, pull requests and board status in one workspace instead of four separate tools.}
+          \resumeItem{Frontend in React with Auth0 login and organisation-wise workspaces; backend in FastAPI with a separate router and service for each integration.}
+          \resumeItem{Added pages for daily standups, capacity planning and a combined QMetry 360 view of a project.}
+        \resumeItemListEnd
+
+    \resumeProjectHeading
+        {\textbf{PrepWise AI} $|$ \emph{Next.js, TypeScript, Firebase, Vapi AI}}{2026}
+        \resumeItemListStart
+          \resumeItem{A mock interview app: the user picks a role and tech stack, then answers questions out loud to a voice AI interviewer (Vapi with GPT-4) in a real-time call.}
+          \resumeItem{After the interview, Gemini scores the transcript on communication, technical knowledge, problem-solving, role fit and confidence, and returns written strengths and areas to improve.}
+          \resumeItem{Used Firebase Authentication for sign-in and Firestore to store past interviews and their feedback, so users can track how they improve over attempts.}
+        \resumeItemListEnd
+
+    \resumeProjectHeading
+        {\textbf{AI Chess Bot} $|$ \emph{Python, Minimax Algorithm}}{2025}
+        \resumeItemListStart
+          \resumeItem{Built a chess bot in Python that plays a complete game against the user, handling legal moves, captures, check and checkmate through the python-chess library.}
+          \resumeItem{Move selection runs on minimax: the bot looks a few moves ahead and scores each resulting board using piece values and position, then picks the move with the best score.}
+          \resumeItem{Added a simple interface to play against the bot and change its difficulty by changing how deep it searches.}
         \resumeItemListEnd
   \resumeSubHeadingListEnd
 
-%-----------CERTIFICATIONS-----------
 \section{Certifications \& Coding Profiles}
   \resumeSubHeadingListStart
     \resumeSubheading
@@ -134,9 +130,8 @@
 
   \vspace{-6pt}
   \begin{itemize}[leftmargin=0.15in, label={}]
-    \item \small{\textbf{LeetCode}{: Solved 200+ problems in C++ covering data structures and algorithms.}}
-    \item \small{\textbf{Competitive Programming}{: Active participant in weekly LeetCode contests and CodeForces Div-I/II rounds.}}
+    \item \small{\textbf{LeetCode}{: Solved 350+ problems in C++; regular participant in weekly contests.}}
+    \item \small{\textbf{Codeforces}{: Active participant in rated rounds.}}
   \end{itemize}
 
-%-------------------------------------------
 \end{document}
